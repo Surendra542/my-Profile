@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+     <input type="text" id="n1" />
+  <button type="button" onclick="pattern()">pattern</button>
+
+  
+  <div id="output"></div>
+
+  <script>
+    function pattern() {
+      var a = document.getElementById("n1").value;
+      var output = "";
+
+      for (let i = 1; i <= a; i++) {
+        for (let j = 1; j <= i; j++) {
+          output += "*";
+        }
+        output += "<br>";
+      }
+
+      // Show the pattern inside the output div
+      document.getElementById("output").innerHTML = output;
+    }
+  </script>
+
+
+</body>
+</html>

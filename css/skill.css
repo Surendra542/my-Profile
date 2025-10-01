@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #2f3c4f; /* dark background */
+  color: #fff;
+}
+ .header-top {
+      background-color: lightgray;
+      color: white;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+    }
+     nav a {
+      color: black;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+.skills-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.title {
+  font-size: 40px;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px #ff6600;
+  margin-bottom: 40px;
+}
+
+.skills-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Skills box */
+.skills-box {
+  width: 40%;
+  background: #394b63;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px #ff6600;
+}
+
+.skills-box p {
+  margin: 15px 0 5px;
+  font-weight: bold;
+  text-align: left;
+}
+
+/* Progress bars */
+.bar {
+  background: #ddd;
+  height: 8px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: #1e90ff;
+  border-radius: 5px;
+}
+
+/* Profile image */
+.image-box {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 25px #ff6600;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  margin:20px ;
+}
+
+footer a:hover {
+  color: #ffcc00;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  margin-top: 110px;
+  border-radius: 50px;
+  font-size: 15px;
+
+}
+
+footer a {
+  color:red;
+  text-decoration: none;
+  font-size: 25px;
+  font-family: bold;
+  cursor: pointer;
+  
+
+}
+footer a:hover {
+  color: #ffcc00;}
+.footer-head{
+  border-radius: 50px;
+  background-color: lightcoral;
+  border-style: ridge;
+  text-shadow: #1e90ff;
+}

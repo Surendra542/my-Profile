@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #2f3c4f; /* same background */
+  color: #fff;
+}
+ .header-top {
+      background-color: lightgray;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      padding: 15px 0;
+       border-radius: 50%;
+      cursor: pointer;
+    }
+     nav a {
+      color:black;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+       
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+.about-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.title {
+  font-size: 40px;
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px #ff6600;
+  margin-bottom: 40px;
+}
+
+.about-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Profile image (circle with glow) */
+.image-box {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 0 25px #ff6600;
+  margin-bottom: 20px;
+}
+
+.image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* About text */
+.about-text {
+  width: 45%;
+  text-align: left;
+}
+
+.about-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #ff6600;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
